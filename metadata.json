@@ -1,0 +1,6 @@
+{
+  "name": "Dimensionamento Fácil",
+  "description": "Calculadora e histórico de dimensionamento de profissionais de enfermagem com base na complexidade dos pacientes conforme a resolução COFEN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

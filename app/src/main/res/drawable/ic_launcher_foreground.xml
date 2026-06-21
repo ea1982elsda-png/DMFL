@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circle outline frame representing safety / shield -->
+    <path
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M 54,18 A 36,36 0 1,1 53.9,18 Z" />
+    <!-- Vertical bar of Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 47,32 h 14 v 44 h -14 z" />
+    <!-- Horizontal bar of Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 32,47 h 44 v 14 h -44 z" />
+</vector>
